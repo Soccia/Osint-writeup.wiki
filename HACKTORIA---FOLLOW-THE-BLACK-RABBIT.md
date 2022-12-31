@@ -15,3 +15,10 @@
 * beans.bag
 
 ![beansbag](https://user-images.githubusercontent.com/121463483/209889574-90ce7586-1602-4bb6-8ac0-6df34853321d.png)
+
+* Statement jimmy
+[jimmy-statement.txt](https://github.com/Soccia/Osint-writeup/files/10327396/jimmy-statement.txt)
+
+* statement felix
+[felix-statement.txt](https://github.com/Soccia/Osint-writeup/files/10327397/felix-statement.txt)
+
