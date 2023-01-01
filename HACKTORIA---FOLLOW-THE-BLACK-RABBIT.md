@@ -1,4 +1,4 @@
-# test2
+# resources
 
 * password.png
 ![password](https://user-images.githubusercontent.com/121463483/209887729-cd21599b-0b3d-49fc-bbfb-cc394c46ba56.png)
@@ -24,4 +24,11 @@
 
 * kenny
 ![kenny_decode](https://user-images.githubusercontent.com/121463483/210158507-ea80c74f-d165-4a7c-b437-35f261554f44.PNG)
+
+* cyberchef
+![cyberchef](https://user-images.githubusercontent.com/121463483/210158628-c5bf8c09-5f46-493e-ad7d-a7aa5fc85fdb.PNG)
+
+* Job Application
+[job-application.txt](https://github.com/Soccia/Osint-writeup/files/10328169/job-application.txt)
+
 
