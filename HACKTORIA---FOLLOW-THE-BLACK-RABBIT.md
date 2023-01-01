@@ -22,3 +22,6 @@
 * statement felix
 [felix-statement.txt](https://github.com/Soccia/Osint-writeup/files/10327397/felix-statement.txt)
 
+* kenny
+![kenny_decode](https://user-images.githubusercontent.com/121463483/210158507-ea80c74f-d165-4a7c-b437-35f261554f44.PNG)
+
